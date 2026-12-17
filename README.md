@@ -9,4 +9,4 @@ quickframer install-quick-action
 
 | Formula | Description |
 | --- | --- |
-| [quickframer](https://github.com/kimjj81/quickframer) | Thumbnails from photos and videos, from Finder's Quick Actions or the command line |
+| [quickframer](https://github.com/kimjj81/quickframer) | Frame photos with camera, lens and exposure info, from Finder or the command line |
