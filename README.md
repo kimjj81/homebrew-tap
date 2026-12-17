@@ -9,4 +9,4 @@ quickframer install-quick-action
 
 | Formula | Description |
 | --- | --- |
-| [quickframer](https://github.com/kimjj81/quickframer) | Frame photos with camera, lens and exposure info, from Finder or the command line |
+| [quickframer](https://github.com/studiojin-dev/QuickFramer) | Frame photos with camera, lens and exposure info, from Finder or the command line |
